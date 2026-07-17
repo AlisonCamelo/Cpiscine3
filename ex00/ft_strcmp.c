@@ -6,7 +6,7 @@
 /*   By: acamelo <acamelo@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 14:22:58 by acamelo           #+#    #+#             */
-/*   Updated: 2026/02/19 16:59:18 by acamelo          ###   ########.fr       */
+/*   Updated: 2026/07/17 14:19:36 by acamelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,12 +19,10 @@ int	ft_strcmp(char *s1, char *s2)
 
 	a = 0;
 	while (s1[a] != '\0' && s1[a] == s2[a])
-	{
 		a++;
-	}
 	return (s1[a] - s2[a]);
 }
-/*int main(void)
+int main(void)
 {
     printf("prueba: %d\n", strcmp("a", "a"));
     printf ("1: %d\n", ft_strcmp("hola", "hola"));
@@ -32,4 +30,4 @@ int	ft_strcmp(char *s1, char *s2)
     printf ("3: %d\n", ft_strcmp("abc", "abd"));
     printf ("4: %d\n", ft_strcmp("abd", "abc"));
     return(0);
-}*/
+}
