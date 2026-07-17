@@ -6,12 +6,12 @@
 /*   By: acamelo <acamelo@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 14:22:58 by acamelo           #+#    #+#             */
-/*   Updated: 2026/02/19 17:43:24 by acamelo          ###   ########.fr       */
+/*   Updated: 2026/07/17 14:20:55 by acamelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-//#include <stdio.h>
-//#include <string.h>
+#include <stdio.h>
+#include <string.h>
 
 char	*ft_strncat(char *dest, char *src, unsigned int nb)
 {
@@ -33,10 +33,10 @@ char	*ft_strncat(char *dest, char *src, unsigned int nb)
 	dest[i] = '\0';
 	return (dest);
 }
-/*
+
 int main()
 {
     char dest[20] = "Alison";
     char src[] = "Dayana";
     printf("%s\n", ft_strncat(dest, src, 6));
-}*/
+}
