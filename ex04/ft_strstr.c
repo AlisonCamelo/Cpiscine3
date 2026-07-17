@@ -6,12 +6,12 @@
 /*   By: acamelo <acamelo@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 14:22:58 by acamelo           #+#    #+#             */
-/*   Updated: 2026/02/18 15:29:40 by acamelo          ###   ########.fr       */
+/*   Updated: 2026/07/17 14:21:07 by acamelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-//#include <stdio.h>
-//#include <string.h>
+#include <stdio.h>
+#include <string.h>
 
 char	*ft_strstr(char *str, char *to_find)
 {
@@ -34,10 +34,10 @@ char	*ft_strstr(char *str, char *to_find)
 	}
 	return (0);
 }
-/*int main()
+int main()
 {
     char str[20] = "Hola Hola akajx"; 
 	char to_find[] = "Hola";
 
 	printf("%s", ft_strstr(str, to_find));
-}*/
+}
